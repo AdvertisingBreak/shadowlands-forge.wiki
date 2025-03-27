@@ -12,9 +12,9 @@ This section describes the usual progression when playing this mod according to 
 
 ### The Nether
 
-To get started you will first have to find Traces of the Shadows in the Nether. Defeating a Lesser Shadow will result into it dropping Shadow Energy Orbs. These [Orbs can be collected](#Collecting Shadow Energy) using an Empty Essence Bottle. Essence Bottles are crafted by combining glass bottles with Energy Shards. Energy Fragment Ores can be found across the Nether. Once you have collected Shadow Energy you will unlock [Knowledge](#Knowledge) of using the [Altar of the Shadows](#Altar of the Shadows).
+To get started you will first have to find Traces of the Shadows in the Nether. Defeating a Lesser Shadow will result into it dropping Shadow Energy Orbs. These [Orbs can be collected](#collecting-shadow-energy) using an Empty Essence Bottle. Essence Bottles are crafted by combining glass bottles with Energy Shards. Energy Fragment Ores can be found across the Nether. Once you have collected Shadow Energy you will unlock [Knowledge](#knowledge) of using the [Altar of the Shadows](#altar-of-the-shadows).
 
-The next goal is to find an Altar of the Shadows. Altars generate next to [Abandoned Shadowlands Portals](#Abandoned Shadowlands Portal). These Portals are located in the Nether and can be found using a Tracker of Abandoned Portals, crafted by combining an Eye of Ender with Metallic Bones. Metallic Bones are dropped from Depths Skeletons, Depths Golems or Depths Titans that naturally Spawn in the Nether. Unlike an Eye of Ender this tracker will not break after being thrown. 
+The next goal is to find an Altar of the Shadows. Altars generate next to [Abandoned Shadowlands Portals](#abandoned-shadowlands-portal). These Portals are located in the Nether and can be found using a Tracker of Abandoned Portals, crafted by combining an Eye of Ender with Metallic Bones. Metallic Bones are dropped from Depths Skeletons, Depths Golems or Depths Titans that naturally Spawn in the Nether. Unlike an Eye of Ender this tracker will not break after being thrown. 
 
 Alternatively you can also use a command to find this structure
 
@@ -25,24 +25,24 @@ Alternatively you can also use a command to find this structure
 
 Once you have found an Abandoned Shadowlands Portal you will encounter a large number of Depths Ghosts. You will have to obtain at least 6 Fiery Ritual Stones from them. If you break their Spawner before obtaining all of these items the Ghosts are still going to naturally spawn around the structure and occasionally in the rest of the Nether. To activate the Portal you need a Key to the Shadowlands. As long as you don't have access to the Resources of the Shadowlands, this Key can only be obtained by defeating Baelzor, the Gatekeeper of the Shadowlands.
 
-To summon [Baelzor](#Baelzor) you need to perform an Ritual in the Altar by combining Fiery Ritual Stones with Charged Energy Shards and some Metallic Bones. Energy Shards can either be charged by collecting Shadow Energy Orbs while holding them in your offhand or by combining them with 30 Shadow Energy in the Altar. You also need to provide Energy to the Altar either in the form of a filled Essence Bottle or other items. The easiest way to get enough Shadow Energy is by searching for plants in the Crimson Forest or the Warped Forest. The Forests contain Metallic Flowers, Jalapenos and Energy Flowers which can be harvested and grown like regular crops for a constant supply of Shadow Energy.
+To summon [Baelzor](#baelzor) you need to perform an Ritual in the Altar by combining Fiery Ritual Stones with Charged Energy Shards and some Metallic Bones. Energy Shards can either be charged by collecting Shadow Energy Orbs while holding them in your offhand or by combining them with 30 Shadow Energy in the Altar. You also need to provide Energy to the Altar either in the form of a filled Essence Bottle or other items. The easiest way to get enough Shadow Energy is by searching for plants in the Crimson Forest or the Warped Forest. The Forests contain Metallic Flowers, Jalapenos and Energy Flowers which can be harvested and grown like regular crops for a constant supply of Shadow Energy.
 
-After defeating Baelzor you will receive the Key to the Shadowlands which can either be used to activate the abandoned Portal or to place a new Portal at any other location. Baelzor drops his heart, which you can use to create your first [Heart Extension](#Heart Extensions).
+After defeating Baelzor you will receive the Key to the Shadowlands which can either be used to activate the abandoned Portal or to place a new Portal at any other location. Baelzor drops his heart, which you can use to create your first [Heart Extension](#heart-extensions).
 
 
 
 ### The Shadowlands
 
-Entering the Shadowlands you will not only face more powerful mobs than in previous dimensions but also get access to powerful new equipment such as [Scepters](#Scepters), [Runes](#Book of Runes) or various [Armor Sets](#Armor Sets). 
+Entering the Shadowlands you will not only face more powerful mobs than in previous dimensions but also get access to powerful new equipment such as [Scepters](#scepters), [Runes](#book-of-runes) or various [Armor Sets](#armor-sets). 
 
-There are multiple bosses in the Shadowlands, the first of them are located in the Shadow Forest. Using a Tracker of the Faded you will find a [castle of Royal Faded Shadows](#Faded Castle). The Castle is protected by Sources of Structure Aura which will force you to use the main entrance. When you enter the castle you will immediately find the [Faded Shadow King](#Faded Shadow King) and the [Faded Shadow Queen](#Faded Shadow Queen). 
+There are multiple bosses in the Shadowlands, the first of them are located in the Shadow Forest. Using a Tracker of the Faded you will find a [castle of Royal Faded Shadows](#faded-castle). The Castle is protected by Sources of Structure Aura which will force you to use the main entrance. When you enter the castle you will immediately find the [Faded Shadow King](#faded-shadow-king) and the [Faded Shadow Queen](#faded-shadow-queen). 
 
-Defeating the Royal Faded Shadows and consuming Royal Faded Shadow Energy will grant you the [knowledge](#Knowledge) required to use [Structure Portals](#Structure Portal). 
+Defeating the Royal Faded Shadows and consuming Royal Faded Shadow Energy will grant you the [knowledge](#knowledge) required to use [Structure Portals](#structure-portal). 
 
-The next boss required for progression is a [Real Shadow](#Real Shadow). To summon it you have to find a [Real Shadow Castle](#Real Shadow Castle) which are located in the Wasteland or the Infested Fields. The castle is guarded by some Shadow Skeletons. After defeating the guards you are faced with a Reappearing Door that you can not open yet. Watching the guards closely could give you a hint on how to enter the Castle nonetheless.
+The next boss required for progression is a [Real Shadow](#real-shadow). To summon it you have to find a [Real Shadow Castle](#real-shadow-castle) which are located in the Wasteland or the Infested Fields. The castle is guarded by some Shadow Skeletons. After defeating the guards you are faced with a Reappearing Door that you can not open yet. Watching the guards closely could give you a hint on how to enter the Castle nonetheless.
 
 Entering the Real Shadow Castle
-To enter the castle you will have to make use of the Ability to access [Structure Portals](#Structure Portal). Get a Teleporting Essence and look out for an exposed Structure Portal. You will find a portal on top of  the Tower which has the main entrance. Alternatively you can also acccess the Castle through a broken window at the side of a tower which can be entered by using an Ender Pearl. Shadow Fruits or Chorus Fruits may also be sufficient for teleporting through the walls.
+To enter the castle you will have to make use of the Ability to access [Structure Portals](#structure-portal). Get a Teleporting Essence and look out for an exposed Structure Portal. You will find a portal on top of  the Tower which has the main entrance. Alternatively you can also acccess the Castle through a broken window at the side of a tower which can be entered by using an Ender Pearl. Shadow Fruits or Chorus Fruits may also be sufficient for teleporting through the walls.
 
 
 Once you have entered the Castle you are met with the next challenge which is summoning a Real Shadow. Look out for a way to access the top layer of the second Tower. 
@@ -52,52 +52,52 @@ The second Tower of the Castle does not contain any Structure Portals. Instead y
 Finally the Boss can be summoned by switching the correct lever in the top room of the tower.
 
 
-Defeating a Real Shadow or collecting its Semi-Real Bone grants you the [knowledge](#Knowledge) to open the Reappearing Doors of the castle. You are now capable to navigate through any structure of the Shadowlands which faces you with multiple options.
+Defeating a Real Shadow or collecting its Semi-Real Bone grants you the [knowledge](#knowledge) to open the Reappearing Doors of the castle. You are now capable to navigate through any structure of the Shadowlands which faces you with multiple options.
 
-If you feel well prepared you can directly search for the final boss of the Shadowlands. It is however recommended to locate an [Eternal Dungeon](#Eternal Dungeon) first. The Eternal Dungeon is hidden below the Shadowlands and generates in any non-frozen biome. Occasionally you will also find a map to an Eternal Dungeon in the secret room of a [Tall Tower](#Tall Tower). The dungeon is full of Shadow Reflections. You can prepare to fight them by collecting [Reflective Constants](#Reflective Constant). The Center of the Dungeon is guarded by an [Eternal Shadow Reflection](#Eternal Shadow Reflection), a powerful Shadow Reflection which can not just control its own attributes but even bend time itself.
+If you feel well prepared you can directly search for the final boss of the Shadowlands. It is however recommended to locate an [Eternal Dungeon](#eternal-dungeon) first. The Eternal Dungeon is hidden below the Shadowlands and generates in any non-frozen biome. Occasionally you will also find a map to an Eternal Dungeon in the secret room of a [Tall Tower](#tall-tower). The dungeon is full of Shadow Reflections. You can prepare to fight them by collecting [Reflective Constants](#reflective-constant). The Center of the Dungeon is guarded by an [Eternal Shadow Reflection](#eternal-shadow-reflection), a powerful Shadow Reflection which can not just control its own attributes but even bend time itself.
 
-Defeating an Eternal Shadow Reflection grants you the [knowledge](#Knowledge) of Altering the flow of time. This knowledge is required to access a [Reversal Machine](#Reversal Machine) which can be created using the Core of Reversal dropped by the boss. One of the Essence Bottles that can be reversed in this machine is Unreal Energy which will produce a Pure Essence Bottle of Reality Energy. Consuming this essence will allow you to trade with [Unreal Priests](#Unreal Priest) that can be found in an [Unreal Village](#Unreal Village). 
+Defeating an Eternal Shadow Reflection grants you the [knowledge](#knowledge) of Altering the flow of time. This knowledge is required to access a [Reversal Machine](#reversal-machine) which can be created using the Core of Reversal dropped by the boss. One of the Essence Bottles that can be reversed in this machine is Unreal Energy which will produce a Pure Essence Bottle of Reality Energy. Consuming this essence will allow you to trade with [Unreal Priests](#unreal-priest) that can be found in an [Unreal Village](#unreal-village). 
 
-The Unreal Village only generates in the Shadow Highlands. It is inhabited by Unreal Golems and Unreal Shadows which will attack any player in sight. The Unreal Priests however are a more peaceful type of entity that will trade with any Player that they deem worthy of their attention. The most relevant trade of Unreal Priests are Smithing Templates used to upgrade various [Armor Sets](#Armor Sets). 
+The Unreal Village only generates in the Shadow Highlands. It is inhabited by Unreal Golems and Unreal Shadows which will attack any player in sight. The Unreal Priests however are a more peaceful type of entity that will trade with any Player that they deem worthy of their attention. The most relevant trade of Unreal Priests are Smithing Templates used to upgrade various [Armor Sets](#armor-sets). 
 
-All that is left now for you to take over the Shadowlands is to defeat Bragadonth. The Mage of the Shadowlands lives in a [Magical Tower](#Mage Tower) located in the Wasteland. Entering the Tower requires you to be able of opening Reappearing Doors and using Structure Portals. The Tower is guarded by all kinds of Shadow- and Unreal Entities. After you attack Bragadonth in his Throne Room he will teleport out of the Tower and start to reveal his powers against you.
+All that is left now for you to take over the Shadowlands is to defeat Bragadonth. The Mage of the Shadowlands lives in a [Magical Tower](#mage-tower) located in the Wasteland. Entering the Tower requires you to be able of opening Reappearing Doors and using Structure Portals. The Tower is guarded by all kinds of Shadow- and Unreal Entities. After you attack Bragadonth in his Throne Room he will teleport out of the Tower and start to reveal his powers against you.
 
 Defeating Bragadonth
 When Bragaondth is defeated he will reveal his true form as the Traveller of Realities. The Mage was the first entity to ever leave from Unreality who then conquered the Shadowlands. His last words are a warning about what awaits you when following him to the Unreality. Bragaondth will also lose his Eye at the end of the fight, revealing that his Teleportation Powers are actually controlled using multiple hidden Eyes all over his head.
 
-Defeating Bragadonth will provide you with the [Eye of Bragadonth](#Eye of Bragadonth), some resources allowing you to create the [Mage Armor](#Mage Armor) as well as the Key to Unreality.
+Defeating Bragadonth will provide you with the [Eye of Bragadonth](#eye-of-bragadonth), some resources allowing you to create the [Mage Armor](#mage-armor) as well as the Key to Unreality.
 
 
 
 ### The Unreality
 
-The Unreality is a magical dimension that mostly consists out of floating islands above the void. These islands are connected by infinite bridges reaching up until the center island. One of the key items of Unreality are the [Wings of the Ascended](#Wings of the Ascended) which can be created from a Pushing Eagle after defeating multiple [Meteoric Titans](#Meteoric Titan). 
+The Unreality is a magical dimension that mostly consists out of floating islands above the void. These islands are connected by infinite bridges reaching up until the center island. One of the key items of Unreality are the [Wings of the Ascended](#wings-of-the-ascended) which can be created from a Pushing Eagle after defeating multiple [Meteoric Titans](#meteoric-titan). 
 
-In the Center of Unreality you will find [Myreirth, the God of Unreality](#Myreirth). He will attack any player entering his world as he does not want the Player to follow Bragadonth in this Dimension. In order to fight Myreirth it is recommended to obtain [Wings of the Ascended](#Wings of the Ascended) first.
+In the Center of Unreality you will find [Myreirth, the God of Unreality](#myreirth). He will attack any player entering his world as he does not want the Player to follow Bragadonth in this Dimension. In order to fight Myreirth it is recommended to obtain [Wings of the Ascended](#wings-of-the-ascended) first.
 
-It is not possible to defeat Myreirth as long as the Elementary Power Source binds him to the Unreality. You will have to collect 4 fragments of Unreality to create a Seal using the Elementary Power Source. The fragments are distributed in all directions of the Unreality and can be found by following the bridges from starting in the center of this world. The standing meteors indicate the direction in which the Fragments can be found. Each fragment is protected by a Boss that can be summoned by entering an Elementary Portal. The Portals will only open to Players who possess [Knowledge](#Knowledge) of "The Definition of Reality".
+It is not possible to defeat Myreirth as long as the Elementary Power Source binds him to the Unreality. You will have to collect 4 fragments of Unreality to create a Seal using the Elementary Power Source. The fragments are distributed in all directions of the Unreality and can be found by following the bridges from starting in the center of this world. The standing meteors indicate the direction in which the Fragments can be found. Each fragment is protected by a Boss that can be summoned by entering an Elementary Portal. The Portals will only open to Players who possess [Knowledge](#knowledge) of "The Definition of Reality".
 
 - Fragment of Unreal Ice
   - Direction: North
-  - Protected by [Frostforged Thorvald](#Frostforged Thorvald)
+  - Protected by [Frostforged Thorvald](#frostforged-thorvald)
 - Fragment of Unreal Fire
   - Direction: East
-  - Protected by [Ash of Baelzor](#Ash of Baelzor)
+  - Protected by [Ash of Baelzor](#ash-of-baelzor)
 - Fragment of Unreal Gold
   - Direction: South
-  - Protected by [Golden Unreal Golem](#Golden Unreal Golem)
+  - Protected by [Golden Unreal Golem](#golden-unreal-golem)
 - Fragment of Unreal Shadows
   - Direction: West
-  - Protected by [Bragadonth](#Bragadonth (Unreality))
-  - Bragadonth has abandoned the Elementary Portal of the West. He can be found in the [Sanctuary of Bragadonth](#Sanctuary of Bragadonth), which can be found by modifying the Tracker of Shadow Magic
+  - Protected by [Bragadonth](#bragadonth-(unreality))
+  - Bragadonth has abandoned the Elementary Portal of the West. He can be found in the [Sanctuary of Bragadonth](#sanctuary-of-bragadonth), which can be found by modifying the Tracker of Shadow Magic
 
-You can try to Seal Myreirth by bringing all Fragments back to the Elementary Power Source. If you did not manage to obtain a Fragment from a boss they can be respawned by using the [Key of Revival](#Key of Revival) at an Elementary Portal.
+You can try to Seal Myreirth by bringing all Fragments back to the Elementary Power Source. If you did not manage to obtain a Fragment from a boss they can be respawned by using the [Key of Revival](#key-of-revival) at an Elementary Portal.
 
 When trying to Seal Myreirth he will reveal his true form
 After activating the Elementary Power Source, Myreirth reveals that what you brought back were just fragments of his own power. He will than transform into a large golem-like entity that posses all abilities of the bosses you fought previously.
 
 
-If you manage to defeat Myreirth he will drop Unreal Infinity Shadow Energy. Consuming this Energy grants you the [Knowledge](#Knowledge) of "Infinite Shadow Energy". With this knowledge you no longer require Shadow Energy to use various tools from the mod. This Energy can also be used to create a Core of Unreal Infinity which is a crafting ingredient for extremely powerful weapons.
+If you manage to defeat Myreirth he will drop Unreal Infinity Shadow Energy. Consuming this Energy grants you the [Knowledge](#knowledge) of "Infinite Shadow Energy". With this knowledge you no longer require Shadow Energy to use various tools from the mod. This Energy can also be used to create a Core of Unreal Infinity which is a crafting ingredient for extremely powerful weapons.
 
 
 
@@ -117,7 +117,7 @@ WIP
 
 ### Scepters
 
-Scepters are weapons that can be used for both, melee and ranged attacks. Unlike bows they don't rely on projectiles in your inventory. Instead they can be charged with Shadow Energy. Many Scepters can be upgraded with Smithing Templates that can be traded from Frozen Villagers. To obtain these Smithing Templates you first have to defeat [Thorvald](#Thorvald) and get Pure Essence Bottles of Destructive Icy Energy.
+Scepters are weapons that can be used for both, melee and ranged attacks. Unlike bows they don't rely on projectiles in your inventory. Instead they can be charged with Shadow Energy. Many Scepters can be upgraded with Smithing Templates that can be traded from Frozen Villagers. To obtain these Smithing Templates you first have to defeat [Thorvald](#thorvald) and get Pure Essence Bottles of Destructive Icy Energy.
 
 
 
@@ -153,7 +153,7 @@ The mod adds various shields which have significantly more durability and can be
 
 #### Flaming Scale Shield 
 
-When combined with the [Flaming Scale Armor](#Flaming Scale Armor) this shield sets attackers on fire.
+When combined with the [Flaming Scale Armor](#flaming-scale-armor) this shield sets attackers on fire.
 
 
 
@@ -165,15 +165,15 @@ The Book of Sealed Souls can be used to transport various entities. By default i
 - is a villager
 - has been tamed by the Player
 
-To Seal hostile entities  [Soul Containers](#Soul Containers) or the [Amulet of Eternal Chains](#Amulet of Eternal Chains) can be used.
+To Seal hostile entities  [Soul Containers](#soul-containers) or the [Amulet of Eternal Chains](#amulet-of-eternal-chains) can be used.
 
 
 
 ### Eye of Bragadonth
 
-The Eye of Bragadonth allows you to instantly teleport to the destination you are looking at. By default it traces the position you are looking at up to 50 blocks away. The reach can be increased by wearing the [Mage Armor Helmet](#Mage Armor). A valid teleport destination must always have enough space for the player. Players with the ability to fly can teleport mid-air, otherwise it will always teleport onto blocks. The item can either be used by right-clicking it while holding it our by equipping it as a Curio and pressing the keybinding for "Use Eye Ability" (default: "V")
+The Eye of Bragadonth allows you to instantly teleport to the destination you are looking at. By default it traces the position you are looking at up to 50 blocks away. The reach can be increased by wearing the [Mage Armor Helmet](#mage-armor). A valid teleport destination must always have enough space for the player. Players with the ability to fly can teleport mid-air, otherwise it will always teleport onto blocks. The item can either be used by right-clicking it while holding it our by equipping it as a Curio and pressing the keybinding for "Use Eye Ability" (default: "V")
 
-It can also be used to access [Structure Portals](#Structure Portal). Nearby structure portals are automatically targeted when using the Eye. Crouching while using the Eye allows you to go downwards at Structure Portals.
+It can also be used to access [Structure Portals](#structure-portal). Nearby structure portals are automatically targeted when using the Eye. Crouching while using the Eye allows you to go downwards at Structure Portals.
 
 
 
@@ -185,7 +185,7 @@ It can also be used to access [Structure Portals](#Structure Portal). Nearby str
 
 ### Shield Essence
 
-Consuming Shield Access grants you a temporary shield similar to the [Mage Armor](#Mage Armor)
+Consuming Shield Access grants you a temporary shield similar to the [Mage Armor](#mage-armor)
 
 - Duration: 24 seconds
 - Shield Health: 100 HP
@@ -194,7 +194,7 @@ Consuming Shield Access grants you a temporary shield similar to the [Mage Armor
 
 ### Foods
 
-Some foods of the mod can be consumed to obtain [Shadow Energy](#Collecting Shadow Energy).
+Some foods of the mod can be consumed to obtain [Shadow Energy](#collecting-shadow-energy).
 
 | Food                        | Shadow Energy    | Effects                                                      |
 | --------------------------- | ---------------- | ------------------------------------------------------------ |
@@ -213,7 +213,7 @@ Some foods of the mod can be consumed to obtain [Shadow Energy](#Collecting Shad
 
 ### Reflective Constant
 
-A Reflective Constant is obtained by Freezing a Frozen Soul in a [Freezing Machine](#Freezing Machine). It can be thrown as a projectile to prevent Shadow Reflections from changing the target that they are actively reflecting. 
+A Reflective Constant is obtained by Freezing a Frozen Soul in a [Freezing Machine](#freezing-machine). It can be thrown as a projectile to prevent Shadow Reflections from changing the target that they are actively reflecting. 
 
 
 
@@ -237,7 +237,7 @@ Each armor piece applies 10% protection against Shadow damage such as the Shadow
 
 #### Infested Shadowforged Armor
 
-This Armor is the upgraded variant of regular [Shadowforged Armor](#Shadowforged Armor).
+This Armor is the upgraded variant of regular [Shadowforged Armor](#shadowforged-armor).
 
 Each armor piece applies 10% protection against Shadow damage such as the Shadow Virus, 5% protection against Magic Damage and 5% protection against Unreal Damage.
 
@@ -308,9 +308,9 @@ This Armor is the upgraded variant of regular Scale Armor. The chestplate protec
 
 #### Mage Armor
 
-Each armor piece applies 15% protection to magic damage, 6.25% protection to Unreal damage and increased knockback resiststance. The helmet increase the teleport distance of the [Eye of Bragadonth](#Eye of Bragadonth) by 50% and the boots block all fall damage.
+Each armor piece applies 15% protection to magic damage, 6.25% protection to Unreal damage and increased knockback resiststance. The helmet increase the teleport distance of the [Eye of Bragadonth](#eye-of-bragadonth) by 50% and the boots block all fall damage.
 
-**Ability**: Mage Shield. The Armor activates a temporary Shield that blocks a certain amount of damage until it disappears. Unlike a regular shield that can be enabled by consuming [Shield Essence](#Shield Essence) this shield blocks 50% more magic damage until it breaks. Its cooldown is 45 seconds and it costs 120 Shadow Energy per armor piece. The level of the ability increases depending on how many parts of the armor are worn.
+**Ability**: Mage Shield. The Armor activates a temporary Shield that blocks a certain amount of damage until it disappears. Unlike a regular shield that can be enabled by consuming [Shield Essence](#shield-essence) this shield blocks 50% more magic damage until it breaks. Its cooldown is 45 seconds and it costs 120 Shadow Energy per armor piece. The level of the ability increases depending on how many parts of the armor are worn.
 
 - Duration: 6 to 24 seconds
 - Shield Health:  40 to 160 HP
@@ -325,13 +325,13 @@ The mod adds various items that can be used with the Curios API. If Curios is no
 
 #### Heart Extensions
 
-Heart Extensions are powerful items that will permanently increase the maximum health of a player. The first Heart Extension can be created in the Altar by using the Heart of [Baelzor](#Baelzor). This item can be leveled up by defeating other bosses of the mod and it remains in your inventory after death.
+Heart Extensions are powerful items that will permanently increase the maximum health of a player. The first Heart Extension can be created in the Altar by using the Heart of [Baelzor](#baelzor). This item can be leveled up by defeating other bosses of the mod and it remains in your inventory after death.
 
 
 
 #### Charm of Reality Bound
 
-This Charm can be equipped to weaken lesser [Unreal Entities](#Unreal Entities) by reducing the damage of their projectiles to the level of Unreal Entities spawned in the Shadowlands. When charged with Shadow Energy it blocks up to 25% of Unreal Damage.
+This Charm can be equipped to weaken lesser [Unreal Entities](#unreal-entities) by reducing the damage of their projectiles to the level of Unreal Entities spawned in the Shadowlands. When charged with Shadow Energy it blocks up to 25% of Unreal Damage.
 
 
 
@@ -343,7 +343,7 @@ This item can be attached to the Body-Slot to grant a player creative-like fligh
 
 #### Amulet of Eternal Chains
 
-This Amulet improves your ability to seal entities. This usage is documented in the [Soul Containers](#Soul Containers) section.
+This Amulet improves your ability to seal entities. This usage is documented in the [Soul Containers](#soul-containers) section.
 
 Wearing the Amulet also prevents you from dropping any held tools. This feature was implemented specifically against the effect of Infernal Mobs which allows entities to drop your weapon. Tools can still be dropped when opening your inventory.
 
@@ -360,16 +360,16 @@ Wearing the Amulet also prevents you from dropping any held tools. This feature 
 
 ### Collecting Shadow Energy
 
-Players can use Shadow Energy for items such as [Scepters](#Scepters), Charms, [Runes](Book of Runes), Armors and other Tools as well as fuel for various [machines](#Machines).
+Players can use Shadow Energy for items such as [Scepters](#scepters), Charms, [Runes](Book of Runes), Armors and other Tools as well as fuel for various [machines](#machines).
 
 Generally there are 2 sources of Shadow Energy in the game:
 
 - Defeating various Shadowlands Entities
-- Obtaining items with a Shadow Energy value including various [food](#Foods)
+- Obtaining items with a Shadow Energy value including various [food](#foods)
 
-Shadow Energy from Entities is dropped in the form of Orbs. These Orbs can be collected by either holding an item that stores Shadow Energy or by unlocking [knowledge of Collecting Shadow Energy](#Knowledge) to store Energy directly as a Player. 
+Shadow Energy from Entities is dropped in the form of Orbs. These Orbs can be collected by either holding an item that stores Shadow Energy or by unlocking [knowledge of Collecting Shadow Energy](#knowledge) to store Energy directly as a Player. 
 
-Shadow Energy stored in Items can be transferred to Essence Bottles in the [Altar of the Shadows](#Altar of the Shadows). The Altar can add as much Shadow Energy as an item stores to it at once and it will only consume as much Energy as needed. Alternatively you can combine various tools with filled Essence Bottles in the crafting grid to charge them.
+Shadow Energy stored in Items can be transferred to Essence Bottles in the [Altar of the Shadows](#altar-of-the-shadows). The Altar can add as much Shadow Energy as an item stores to it at once and it will only consume as much Energy as needed. Alternatively you can combine various tools with filled Essence Bottles in the crafting grid to charge them.
 
 
 
@@ -386,7 +386,7 @@ There are 3 sizes of Essence Bottles
 
 - Regular, store 100 Shadow Energy, used for Pure Essence Bottles
 - Big Essence Bottles, store 1000 Shadow Energy, used to collect large amounts of Shadow Energy
-- Huge Essence Bottles, store 20000 Shadow Energy, used to collect as much  Shadow Energy as possible, mostly to split it up using an [Essence Bottle Extractor](#Essence Bottle Extractor) later
+- Huge Essence Bottles, store 20000 Shadow Energy, used to collect as much  Shadow Energy as possible, mostly to split it up using an [Essence Bottle Extractor](#essence-bottle-extractor) later
 
 
 
@@ -402,9 +402,9 @@ There are various types of Shadow Energy
 | Shadow                        | Dropped by Shadow Entities such as Lesser Shadows, Shadow Skeletons, Fading Shadows, Shadow Reflections or Shadow Executors. It can also be obtained from Shadow Pearls |
 | Ice                           | Dropped by Icy Entities such as Icy Ghosts, Frozen Souls, Mutated Spiders, Mutated Scorpions or Ice Titans. It can also be obtained from Frozen Souls |
 | Unreal                        | Dropped by Unreal Entities such as Unreal Shadows, Unreal Priests, Unreal Golems or Meteoric Titans. It can also be obtained from Unreal Energy or Energy Charged Unreal Flesh |
-| Reality                       | Can only be Obtained in the [Reversal Machine](#Reversal Machine) by reversing a Pure Essence Bottle of Unreal Energy |
-| Light                         | Can only be Obtained in the [Reversal Machine](#Reversal Machine) by reversing a Pure Essence Bottle of Shadow Energy |
-| Fire                          | Can only be Obtained in the [Reversal Machine](#Reversal Machine) by reversing a Pure Essence Bottle of Ice Energy |
+| Reality                       | Can only be Obtained in the [Reversal Machine](#reversal-machine) by reversing a Pure Essence Bottle of Unreal Energy |
+| Light                         | Can only be Obtained in the [Reversal Machine](#reversal-machine) by reversing a Pure Essence Bottle of Shadow Energy |
+| Fire                          | Can only be Obtained in the [Reversal Machine](#reversal-machine) by reversing a Pure Essence Bottle of Ice Energy |
 | Destructive Icy Energy        | Dropped by Thorvald                                          |
 | Royal Faded Shadow Energy     | Dropped by the Faded Shadow King and the Faded Shadow Queen  |
 | Real Shadow Energy            | Dropped by a Real Shadow                                     |
@@ -412,7 +412,7 @@ There are various types of Shadow Energy
 | Magical Shadow Energy         | Dropped by Bragadonth                                        |
 | Unreal Infinity Shadow Energy | Dropped by Myreirth                                          |
 
-Types of Shadow Energy are only relevant when filling up Essence Bottles. If a regular Essence Bottles is filled with 100 Shadow Energy of the same type it turns into a Pure Essence Bottle. Pure Essence Bottles are used for various recipes and some of them grant [Knowledge](#Knowledge) when they are consumed. To obtain Pure Essence Bottles after already collecting various types of Shadow Energy in the same bottle an [Essence Bottle Extractor](#Essence Bottle Extractor) can be used to split up various types of Shadow Energy. 
+Types of Shadow Energy are only relevant when filling up Essence Bottles. If a regular Essence Bottles is filled with 100 Shadow Energy of the same type it turns into a Pure Essence Bottle. Pure Essence Bottles are used for various recipes and some of them grant [Knowledge](#knowledge) when they are consumed. To obtain Pure Essence Bottles after already collecting various types of Shadow Energy in the same bottle an [Essence Bottle Extractor](#essence-bottle-extractor) can be used to split up various types of Shadow Energy. 
 
 
 
@@ -426,7 +426,7 @@ Following knowledge is currently implemented in the game
 | ---------------------------- | ---- | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | Shadow Energy                | 0    | Collecting Shadow Energy in an Essence Bottle                | Accessing the Altar of the Shadows                           |
 | Collecting Shadow Energy     | 1    | Enter the Shadowlands                                        | Collecting and storing Shadow Energy directly as a Player    |
-| Using Structure Portals      | 2    | Consuming Royal Shadow Energy, dropped by the Faded Shadow King and Queen | Access [Structure Portal Blocks](#Structure Portal)          |
+| Using Structure Portals      | 2    | Consuming Royal Shadow Energy, dropped by the Faded Shadow King and Queen | Access [Structure Portal Blocks](#structure-portal)          |
 | Opening Reappearing Doors    | 3    | Defeat a Real Shadow or collect a Semi Real Bone             | Open Reappearing Doors by right-clicking them                |
 | Travelling between Realities | 4    | Defeat Bragadonth or Collect Magical Shadow Energy           | -                                                            |
 | Altering the Flow of Time    | 5    | Defeat an Eternal Reflection or collect a Core of Reversal   | Accessing the Reversal Machine                               |
@@ -445,12 +445,12 @@ Following knowledge is currently implemented in the game
 
 ### Structure Portal
 
-Structure Portals are used as elevators between multiple layers of a structure. [Knowledge](#Knowledge) of using Structure Portals is required to interact with them.
+Structure Portals are used as elevators between multiple layers of a structure. [Knowledge](#knowledge) of using Structure Portals is required to interact with them.
 
 There are multiple ways to use Structure Portals
 
 - clicking the block and using 5 Shadow Energy to teleport
-- using a token such as Teleporting Essence or the [Eye of Bragadonth](#Eye of Bragadonth). This will consume durability of the token.
+- using a token such as Teleporting Essence or the [Eye of Bragadonth](#eye-of-bragadonth). This will consume durability of the token.
 
 Crouch to go down, otherwise a usage will go upwards. The portals have a vertical distance of 80 blocks and a radius of 4 blocks. Therefore it is not necessary to place the Structure Portals directly above each other.
 
@@ -486,7 +486,7 @@ Some common errors and when trying to process recipes and other useful informati
   - Indicates that at least one nearby Energy Source is a lower level than the level that is required for the recipe
 - "Required Soul"
   - A Soul container required for the recipe is missing
-  - see [Soul Containers](#Soul Containers)
+  - see [Soul Containers](#soul-containers)
 - "Shadow Energy"
   - indicates how much Shadow Energy will be used to charge an item in the Altar
 
@@ -497,11 +497,11 @@ Some common errors and when trying to process recipes and other useful informati
 Some recipes require the offering of captured Entity Souls to be processed. Offering Souls for Recipes requires multiple steps:
 
 - Capturing a Soul
-  - A [Book of Sealed Souls](#Book of Sealed Souls) can generally be used to capture passive Entities or tamed Entities
+  - A [Book of Sealed Souls](#book-of-sealed-souls) can generally be used to capture passive Entities or tamed Entities
   - To capture other mobs an Activated Soul Cage is required
     - this projectile can seal any entity with a maximum HP of 60 or lower
-    - Its effect can be increased by another 60 HP by wearing the [Amulet of Eternal Chains](#Amulet of Eternal Chains)
-    - Entities captured using a [Book of Sealed Souls](#Book of Sealed Souls) can be transferred to Soul containers in the Altar
+    - Its effect can be increased by another 60 HP by wearing the [Amulet of Eternal Chains](#amulet-of-eternal-chains)
+    - Entities captured using a [Book of Sealed Souls](#book-of-sealed-souls) can be transferred to Soul containers in the Altar
   
   - To utilize a Soul for a Recipe it has to be placed in an Altar Soul Source. This block has to be placed on an Altar Pillar within a radius of 3 blocks around the Altar Center similar to the Energy Sources. The Altar Soul Source can store up to 3 Soul Containers.
 - Whenever a Soul is used for a recipe it will get weaker. Once all the remaining usages are consumed the Soul Container becomes empty again. 
@@ -518,14 +518,14 @@ Note that it might be necessary to re-fill the input slots of an Altar after add
 #### Special recipes
 
 - Key to the Shadowlands, produced by Fiery Ritual Stones
-  - this recipe will summon [Baelzor, Gatekeeper of the Shadowlands](#Baelzor)
+  - this recipe will summon [Baelzor, Gatekeeper of the Shadowlands](#baelzor)
   - it will not directly output any item
-  - see [Nether Progression](#The Nether)
+  - see [Nether Progression](#the-nether)
 
 - Charging items with Shadow Energy
-  - any chargable tool can be combined with as much Shadow Energy as it can store, see [Collecting Shadow Energy](#Collecting Shadow Energy)
+  - any chargable tool can be combined with as much Shadow Energy as it can store, see [Collecting Shadow Energy](#collecting-shadow-energy)
 - Combining Essence Bottles of same type
-  - Essence bottles which contain exactly one [type of Shadow Energy](#Shadow Energy Types) can be combined in the Altar
+  - Essence bottles which contain exactly one [type of Shadow Energy](#shadow-energy-types) can be combined in the Altar
 
 - Removing enchantments
   - An enchanted item can be combined with an Experience Shard and Icy Metal Ingots to remove its enchantment
@@ -540,9 +540,9 @@ Note that it might be necessary to re-fill the input slots of an Altar after add
 - Capturing souls for recipe usages
   - By combining a Book of Sealed Souls and a Soul Container the contents of the Book can be transferred to the Soul Container
   - Note that the reverse order, moving a Soul from a container to a book can be done by adding one Reflective Essence to the recipe
-  - see [Soul Containers](#Soul Containers)
+  - see [Soul Containers](#soul-containers)
 - Moving a captured soul to summon it again
-  - A soul that was captured in any kind of Soul Container can be transferred back to a [Book of Sealed Souls](#Book of Sealed Souls) by combining the book and the Soul Container with one Reflective Essence
+  - A soul that was captured in any kind of Soul Container can be transferred back to a [Book of Sealed Souls](#book-of-sealed-souls) by combining the book and the Soul Container with one Reflective Essence
   - Afterwards the Entity can be released from the book
 - Creating crops from Seeds
   - By combining seeds with Metallic Plant Powder 6 crops can be produced instantly
@@ -568,9 +568,9 @@ Note that it might be necessary to re-fill the input slots of an Altar after add
 
 ### Essence Bottle Extractor
 
-An Essence Bottle Extractor is used to move Shadow Energy from one Essence Bottle into several other bottles. It is most relevant for [obtaining Pure Essence Bottles](#Shadow Energy Types). The top left slot receives an Essence Bottle that contains Shadow Energy. The top right slot is used to store additional bottles that will be used to split up the contents. 
+An Essence Bottle Extractor is used to move Shadow Energy from one Essence Bottle into several other bottles. It is most relevant for [obtaining Pure Essence Bottles](#shadow-energy-types). The top left slot receives an Essence Bottle that contains Shadow Energy. The top right slot is used to store additional bottles that will be used to split up the contents. 
 
-Example: if a bottle contains 3 different [Types of Shadow Energy](#Shadow Energy Types) it should be combined with 3 empty bottles that can each store enough energy of that type. If a larger Essence Bottle contains more than 100 Shadow Energy of one Type and  it is split up to regular sized Essence Bottles multiple bottles will be used to extract the Energy. The Extractor can extract up to 9 bottles at once, if a large Essence Bottle contains more energy than that it can be processed in multiple steps by removing the extracted Bottles between each usage.
+Example: if a bottle contains 3 different [Types of Shadow Energy](#shadow-energy-types) it should be combined with 3 empty bottles that can each store enough energy of that type. If a larger Essence Bottle contains more than 100 Shadow Energy of one Type and  it is split up to regular sized Essence Bottles multiple bottles will be used to extract the Energy. The Extractor can extract up to 9 bottles at once, if a large Essence Bottle contains more energy than that it can be processed in multiple steps by removing the extracted Bottles between each usage.
 
 
 
@@ -586,7 +586,7 @@ Its main usage is creating Cooled Shadow Fragments from Burnt Shadow Fragments.
 
 The Freezing Machine provides recipes related to creating the "opposite" item. It is powered with Shadow Energy.
 
-Its main usage is reversing Pure Essence Bottles  to create entirely new [types of Shadow Energy](#Shadow Energy Types).
+Its main usage is reversing Pure Essence Bottles  to create entirely new [types of Shadow Energy](#shadow-energy-types).
 
 
 
@@ -609,13 +609,13 @@ The Gatekeeper of the Shadowlands is the first Boss of the Mod you will encounte
 
 #### Faded Shadow King
 
-The Faded Shadow King spawns in the [Faded Castle](#Faded Castle). Like regular Fading Shadows he will teleport away when he is attacked using projectiles. During battle he will actively swap his position with the Faded Shadow Queen. The Faded Shadow King is capable of melee and ranged combat in which he shoots Shadow Scepter Projectiles, Fireballs and summons additional Fading Shadows.
+The Faded Shadow King spawns in the [Faded Castle](#faded-castle). Like regular Fading Shadows he will teleport away when he is attacked using projectiles. During battle he will actively swap his position with the Faded Shadow Queen. The Faded Shadow King is capable of melee and ranged combat in which he shoots Shadow Scepter Projectiles, Fireballs and summons additional Fading Shadows.
 
 
 
 #### Faded Shadow Queen
 
-The Faded Shadow Queen spawns in the [Faded Castle](#Faded Castle). Unlike any other Fading Shadow this entity will teleport away when you attempt to attack it in melee. The only ways to harm the Faded Shadow Queen are projectiles and magic. During Battle she will actively swap her position with the Faded Shadow King. The Faded Shadow Queen is capable of melee and ranged combat in which she shoots Shadow Scepter Projectiles and uses Potions against her targets.
+The Faded Shadow Queen spawns in the [Faded Castle](#faded-castle). Unlike any other Fading Shadow this entity will teleport away when you attempt to attack it in melee. The only ways to harm the Faded Shadow Queen are projectiles and magic. During Battle she will actively swap her position with the Faded Shadow King. The Faded Shadow Queen is capable of melee and ranged combat in which she shoots Shadow Scepter Projectiles and uses Potions against her targets.
 
 
 
@@ -623,7 +623,7 @@ The Faded Shadow Queen spawns in the [Faded Castle](#Faded Castle). Unlike any o
 
 #### Real Shadow
 
-A Real Shadow can be summoned in a [Real Shadow Castle](#Real Shadow Castle) by pressing a lever in the upper layer of the left tower. Due to its powerful melee attacks it is  advised to focus on attacking it with ranged attacks. The Real Shadow will try to guard itself from projectiles by manipulating Gravity to pull distant attackers closer to its reach. The presence of a Real Shadow will boost lesser Shadow Entities which the Real Shadow periodically summons.
+A Real Shadow can be summoned in a [Real Shadow Castle](#real-shadow-castle) by pressing a lever in the upper layer of the left tower. Due to its powerful melee attacks it is  advised to focus on attacking it with ranged attacks. The Real Shadow will try to guard itself from projectiles by manipulating Gravity to pull distant attackers closer to its reach. The presence of a Real Shadow will boost lesser Shadow Entities which the Real Shadow periodically summons.
 
 The effects of being boosted by a Real Shadow are:
 
@@ -645,7 +645,7 @@ The Eternal Shadow Reflection possesses all abilities of regular Shadow Reflecti
 
 Eternal Shadow Reflections can manipulate the Eternal Flames to burn other entities. When an Entity stays within this Flame for too long the effect will continuously get stronger and deal more damage. The Eternal Flame can not be blocked by Fire Resistance or water buckets. Only Resistance to Unreal Magic Damage will reduce its damage.
 
-Defeating an Eternal Reflection is challenging due to their Ability to manipulate time itself. Using the [Eternal Eye](#Eternal Eye) they can define a point in the timeline that consists of location and health of the surrounding entities. When time is reset all entities will go back to their previous locations and have their health manipulated. The more an Eternal Reflection uses this ability the longer the intervals become. Due to the cooldown between creating points for a time reset the most important time to attack an Eternal Reflection is right after this ability was used. 
+Defeating an Eternal Reflection is challenging due to their Ability to manipulate time itself. Using the [Eternal Eye](#eternal-eye) they can define a point in the timeline that consists of location and health of the surrounding entities. When time is reset all entities will go back to their previous locations and have their health manipulated. The more an Eternal Reflection uses this ability the longer the intervals become. Due to the cooldown between creating points for a time reset the most important time to attack an Eternal Reflection is right after this ability was used. 
 
 To prevent Eternal Reflections from using their Ability it can be attacked using Reflective Constants. Those have a 33% chance of triggering a time reset to the previously defined timestamp. Particles of the Eternal Flame surrounding an Eternal Reflection indicate that a timestamp was defined.
 
@@ -673,12 +673,12 @@ B.A.T ... what does that even mean? idk come up with something smart.
 
 ### Unreal Entities
 
-Unreal Entities are found in the Shadow Highlands and in the Unreality Dimension. The entities summoned outside of the Unreality can only use a fraction of their power which usually equals dealing only half as much damage. While inside the Unreality a [Charm of Reality Bound](#Charm of Reality Bound) can be used to weaken lesser Unreal creatures.
+Unreal Entities are found in the Shadow Highlands and in the Unreality Dimension. The entities summoned outside of the Unreality can only use a fraction of their power which usually equals dealing only half as much damage. While inside the Unreality a [Charm of Reality Bound](#charm-of-reality-bound) can be used to weaken lesser Unreal creatures.
 
 While any tool will deal damage to the Unreal, the usage of Shadow Damage or Unreal Damage is recommended.
 
 - Shadow/Unreal damage is 50% more effective
-- any other damage is 25% less effective against lesser Unreal Entities and 50% less effective against [Myreirth](#Myreirth)
+- any other damage is 25% less effective against lesser Unreal Entities and 50% less effective against [Myreirth](#myreirth)
 
 
 
