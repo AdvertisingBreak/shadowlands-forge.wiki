@@ -37,12 +37,12 @@ Entering the Shadowlands you will not only face more powerful mobs than in previ
 
 There are multiple bosses in the Shadowlands, the first of them are located in the Shadow Forest. Using a Tracker of the Faded you will find a [castle of Royal Faded Shadows](#Faded Castle). The Castle is protected by Sources of Structure Aura which will force you to use the main entrance. When you enter the castle you will immediately find the [Faded Shadow King](#Faded Shadow King) and the [Faded Shadow Queen](#Faded Shadow Queen). 
 
-Defeating the Royal Faded Shadows and consuming Royal Faded Shadow Energy will grant you the [knowledge](#Knowledge) required to use Structure Portals. 
+Defeating the Royal Faded Shadows and consuming Royal Faded Shadow Energy will grant you the [knowledge](#Knowledge) required to use [Structure Portals](#Structure Portal). 
 
 The next boss required for progression is a [Real Shadow](#Real Shadow). To summon it you have to find a [Real Shadow Castle](#Real Shadow Castle) which are located in the Wasteland or the Infested Fields. The castle is guarded by some Shadow Skeletons. After defeating the guards you are faced with a Reappearing Door that you can not open yet. Watching the guards closely could give you a hint on how to enter the Castle nonetheless.
 
 Entering the Real Shadow Castle
-To enter the castle you will have to make use of the Ability to access Structure Portals. Get a Teleporting Essence and look out for an exposed Structure Portal. You will find a portal on top of  the Tower which has the main entrance. Alternatively you can also acccess the Castle through a broken window at the side of a tower which can be entered by using an Ender Pearl. Shadow Fruits or Chorus Fruits may also be sufficient for teleporting through the walls.
+To enter the castle you will have to make use of the Ability to access [Structure Portals](#Structure Portal). Get a Teleporting Essence and look out for an exposed Structure Portal. You will find a portal on top of  the Tower which has the main entrance. Alternatively you can also acccess the Castle through a broken window at the side of a tower which can be entered by using an Ender Pearl. Shadow Fruits or Chorus Fruits may also be sufficient for teleporting through the walls.
 
 
 Once you have entered the Castle you are met with the next challenge which is summoning a Real Shadow. Look out for a way to access the top layer of the second Tower. 
@@ -164,9 +164,8 @@ The Book of Sealed Souls can be used to transport various entities. By default i
 - is passive
 - is a villager
 - has been tamed by the Player
-- is not passive but has the Chained Souls potion effect, see [Soul Containers](#Soul Containers)
 
-To Seal hostile entities without the Chained Souls effect the [Amulet of Eternal Chains](#Amulet of Eternal Chains) can be equipped.
+To Seal hostile entities  [Soul Containers](#Soul Containers) or the [Amulet of Eternal Chains](#Amulet of Eternal Chains) can be used.
 
 
 
@@ -174,7 +173,7 @@ To Seal hostile entities without the Chained Souls effect the [Amulet of Eternal
 
 The Eye of Bragadonth allows you to instantly teleport to the destination you are looking at. By default it traces the position you are looking at up to 50 blocks away. The reach can be increased by wearing the [Mage Armor Helmet](#Mage Armor). A valid teleport destination must always have enough space for the player. Players with the ability to fly can teleport mid-air, otherwise it will always teleport onto blocks. The item can either be used by right-clicking it while holding it our by equipping it as a Curio and pressing the keybinding for "Use Eye Ability" (default: "V")
 
-It can also be used to access Structure Portals. Nearby structure portals are automatically targeted when using the Eye. Crouching while using the Eye allows you to go downwards at Structure Portals.
+It can also be used to access [Structure Portals](#Structure Portal). Nearby structure portals are automatically targeted when using the Eye. Crouching while using the Eye allows you to go downwards at Structure Portals.
 
 
 
@@ -344,7 +343,7 @@ This item can be attached to the Body-Slot to grant a player creative-like fligh
 
 #### Amulet of Eternal Chains
 
-This Amulet increases the Chained Souls effect used for sealing entities. It adds up with the potion effect allowing you to seal more powerful entities. This usage is documented in the [Soul Containers](#Soul Containers) section.
+This Amulet improves your ability to seal entities. This usage is documented in the [Soul Containers](#Soul Containers) section.
 
 Wearing the Amulet also prevents you from dropping any held tools. This feature was implemented specifically against the effect of Infernal Mobs which allows entities to drop your weapon. Tools can still be dropped when opening your inventory.
 
@@ -426,8 +425,8 @@ Following knowledge is currently implemented in the game
 | Name                         | ID   | Unlocked by                                                  | Usages                                                       |
 | ---------------------------- | ---- | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | Shadow Energy                | 0    | Collecting Shadow Energy in an Essence Bottle                | Accessing the Altar of the Shadows                           |
-| Collecting Shadow Energy     | 1    | Enter the Shadowlands                                        | Collecting and storing Shadow Energydirectly as a Player     |
-| Using Structure Portals      | 2    | Consuming Royal Shadow Energy, dropped by the Faded Shadow King and Queen | Access Structure Portal Blocks with Teleporting Essence      |
+| Collecting Shadow Energy     | 1    | Enter the Shadowlands                                        | Collecting and storing Shadow Energy directly as a Player    |
+| Using Structure Portals      | 2    | Consuming Royal Shadow Energy, dropped by the Faded Shadow King and Queen | Access [Structure Portal Blocks](#Structure Portal)          |
 | Opening Reappearing Doors    | 3    | Defeat a Real Shadow or collect a Semi Real Bone             | Open Reappearing Doors by right-clicking them                |
 | Travelling between Realities | 4    | Defeat Bragadonth or Collect Magical Shadow Energy           | -                                                            |
 | Altering the Flow of Time    | 5    | Defeat an Eternal Reflection or collect a Core of Reversal   | Accessing the Reversal Machine                               |
@@ -439,6 +438,25 @@ Following knowledge is currently implemented in the game
 
 
 ----
+
+## Blocks
+
+
+
+### Structure Portal
+
+Structure Portals are used as elevators between multiple layers of a structure. [Knowledge](#Knowledge) of using Structure Portals is required to interact with them.
+
+There are multiple ways to use Structure Portals
+
+- clicking the block and using 5 Shadow Energy to teleport
+- using a token such as Teleporting Essence or the [Eye of Bragadonth](#Eye of Bragadonth). This will consume durability of the token.
+
+Crouch to go down, otherwise a usage will go upwards. The portals have a vertical distance of 80 blocks and a radius of 4 blocks. Therefore it is not necessary to place the Structure Portals directly above each other.
+
+
+
+---
 
 ## Machines
 
@@ -480,16 +498,16 @@ Some recipes require the offering of captured Entity Souls to be processed. Offe
 
 - Capturing a Soul
   - A [Book of Sealed Souls](#Book of Sealed Souls) can generally be used to capture passive Entities or tamed Entities
-  - To capture a non-passive Entity its soul has to be weakened using a Potion of Chained Souls. 
-    - This potion can be brewed using Reflective Constants.
-    - To increase the effectiveness of the Potion it can be combined with more Reflective Constants up to level 3.
-    - Stronger Entities require a higher level of the Chained Soul effect to be sealed. 
-    - The required amplifier is calculated by dividing an Entities maximum health by 20. For example, a Shadow Executor having 40 HP would require the effect "Chained Soul 2" to be sealed. 
-    - The Chained Souls effect can be increased by wearing the [Amulet of Eternal Chains](#Amulet of Eternal Chains) by 3 additional levels
-  - Once the Entity is captured in the Book, it needs to be transferred to a Soul Container. This can be done by combining  the Book of Sealed Entities with a Soul Container in the Altar
-  - An easier method to capture Souls for recipes than the Book of Sealed Souls is the usage of Activated Soul Cages. These items can be thrown onto entities and instantly seal any entity that can be sealed with the Chained Souls 3 effect. The filled Soul Container drops on the ground afterwards. Activated Soul Cages also have more usages than regular Soul Containers
+  - To capture other mobs an Activated Soul Cage is required
+    - this projectile can seal any entity with a maximum HP of 60 or lower
+    - Its effect can be increased by another 60 HP by wearing the [Amulet of Eternal Chains](#Amulet of Eternal Chains)
+    - Entities captured using a [Book of Sealed Souls](#Book of Sealed Souls) can be transferred to Soul containers in the Altar
+  
   - To utilize a Soul for a Recipe it has to be placed in an Altar Soul Source. This block has to be placed on an Altar Pillar within a radius of 3 blocks around the Altar Center similar to the Energy Sources. The Altar Soul Source can store up to 3 Soul Containers.
-- Whenever a Soul is used for a recipe it will get weaker. Once all the remaining usages are consumed the Soul Container becomes empty again.
+- Whenever a Soul is used for a recipe it will get weaker. Once all the remaining usages are consumed the Soul Container becomes empty again. 
+
+  - To regenerate an Entities Soul it can be released using the Book of Sealed Souls and captured again
+
 
 Recipes that require Souls contain Pure Shadow Gems which require the Soul of a Shadow Executor and various Charm recipes that require the Souls of Unreal Priests to be offered. Unrealtiy Infused Metals also require Unreal Priests to be processed.
 
