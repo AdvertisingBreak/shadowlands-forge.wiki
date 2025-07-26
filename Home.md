@@ -1,5 +1,7 @@
 # Shadowlands Mod documentation
 
+> Mod version: 2.3 for 1.20.1
+>
 > WORK IN PROGRESS
 
 
@@ -130,12 +132,29 @@ Scepters are weapons that can be used for both, melee and ranged attacks. Unlike
   - It is not possible to add multiple Runes of the same type unless they define custom data such as a teleport destination.
 - To switch between different Runes a custom keybindung (Shadowlands abilities / "Use next Rune of Book") is used. This key will only work if the book is currently held in the main hand or the off hand
 - The usage of stored Runes is identical to the individual items, hold right click (use item keybinding) until the action is executed and the item is set on cooldown
+- Runes can be removed from the Book in the [Essence Bottle Extractor](#essence-bottle-extractor)
 
 
 
 #### Runes
 
-...
+| Rune                   | Effect                                                       | Energy | Cooldown | Cast |
+| ---------------------- | ------------------------------------------------------------ | ------ | -------- | ---- |
+| Armor Abilities        | Removes all armor ability cooldowns                          | 90     | 10s      | 2s   |
+| Elementary Devastation | Shoots a projectile which causes Meteors to be thrown at all nearby entities | 500    | 10s      | 2s   |
+| Extinguishing          | Grants 12 seconds of Fire Resistance                         | 10     | 1s       | 0.5s |
+| Fertility              | Shoots a projectile which makes all plants in a range of 10 blocks grow | 15     | 1s       | 1s   |
+| Freezing               | Turns Lava and Shadow Lava into packed ice, water into ice, and extinguishes fire in a radius of 10 blocks around the player | 30     | 5s       | 1s   |
+| Glowing                | Applies the glowing effect to up to 16 entities withing a range of 32 blocks. The effect lasts 16 seconds. Entities which are already glowing are not affected. | 20     | 5s       | 1s   |
+| Healing                | Heals 3 hearts                                               | 60     | 15s      | 0.5s |
+| Infestation            | Shoots a projectile which applies a lingering effect of Shadow Virus 2 for 5 seconds | 40     | 8s       | 1.5s |
+| Night Vision           | Grants 3 minutes of Night Vision                             | 10     | 1s       | 1s   |
+| Pushing                | Pushes away up to 8 entities that are within a range of 4 blocks around the player. Pushing entities does not damage them. | 30     | 3s       | 0.5s |
+| Reflections            | Shoots a projectile which turns up to 4 entities within a range of 6 blocks into Shadow Reflections of themselves. | 200    | 20s      | 2s   |
+| Shadow Manifestation   | Converts blocks in a radius of 8 blocks to blocks from the Shadowlands. It affects grass, stone, sand, trees and plants. | 120    | 8s       | 1.5s |
+| Slowing                | Shoots a projectile which applies a lingering effect of Slowness 2 for 4 seconds | 20     | 5s       | 1.5s |
+| Vanishing              | When first used, this Rune will store a location at no Shadow Energy cost. Afterwards it can be used to teleport to this location. Players can also teleport to the location when they are in different dimensions. | 50     | 10s      | 2s   |
+| Warping                | This Rune can be used to allow players to teleport to each other. The destination player must use the Rune first to store themselves as the destination. Afterwards it can be used to teleport to this player. Players can also teleport when they are in different dimensions. | 50     | 10s      | 2s   |
 
 
 
@@ -208,6 +227,11 @@ Some foods of the mod can be consumed to obtain [Shadow Energy](#collecting-shad
 | Shadow Booster              | -                | Speed 5 for 15 seconds, Jump Boost 7 for 15 seconds, Nausea for 7 seconds |
 | Energy Charged Unreal Flesh | 50 Unreal Energy | Regeneration 3 for 8 seconds, Absorption 2 for 30 seconds    |
 | Suspicious Cookie           | 4 Herbal Energy  | Clears all active Potion Effects                             |
+| Infested Energy Fruit*      | 30 Herbal Energy | Clears the Shadow Virus Potion Effect                        |
+
+
+
+\* Infested Energy Fruits are obtained from an Infested Cactus. In order to grow the Fruit, a Cactus needs to collect 30 Shadow Energy worth of Orbs. The Orbs need to directly collide with the Cactus to be collected.
 
 
 
@@ -349,6 +373,72 @@ Wearing the Amulet also prevents you from dropping any held tools. This feature 
 
 
 
+### Enchantments
+
+
+
+#### Reality infusion
+
+Shadow Energy Infusion is a very rare Enchantment for melee weapons. When an entity is attacked with a weapon that has the Reality Infusion enchantment there is a chance to apply the [Reality Bound](#reality-bound) potion effect. The chance and the duration of the effect increase with the level of the enchantment:
+
+| Enchantment Level | Duration | Chance |
+| ----------------- | -------- | ------ |
+| 1                 | 1.25s    | 5%     |
+| 2                 | 1.5s     | 10%    |
+| 3                 | 1.75s    | 15%    |
+
+An enchanted Book can be obtained in the [Altar of the Shadows](#special-recipes) by combining a book with a Pure Essence Bottle of Reality Energy and a Fragment of Reality.
+
+
+
+#### Shadow Energy Infusion
+
+Shadow Energy Infusion is a rare Enchantment for melee weapons. By default, only entities from the Shadowlands [drop Shadow Energy](#collecting-shadow-energy). The enchantment increases the amount of Shadow Energy dropped by an entity with each level.
+
+| Enchantment level | Multiplier |
+| ----------------- | ---------- |
+| 1                 | 6%         |
+| 2                 | 12%        |
+| 3                 | 18%        |
+| 4                 | 24%        |
+| 5                 | 30%        |
+
+Another effect of Shadow Energy Infusion is that it causes regular entities to drop Shadow Energy. The chance for the drop depends on the level of the enchantment. The amount of Shadow Energy depends on the maximum health of the entity.
+
+| Enchantment level | Drop chance |
+| ----------------- | ----------- |
+| 1                 | 10%         |
+| 2                 | 20%         |
+| 3                 | 30%         |
+| 4                 | 40%         |
+| 5                 | 50%         |
+
+Amount: 1 + ("maximum health " / 10)
+
+An enchanted Book can be obtained in the [Altar of the Shadows](#special-recipes) by combining a book with Reflective Essence and a Shard of Unreality.
+
+
+
+#### Shadow Energy Storage
+
+Shadow Energy Storage is a rare Enchantment for all items that can store and use Shadow Energy such as [Scepters](#scepters), [armor sets](#armor-sets) or [Curios](#curios-items). It reduces the Shadow Energy consume with each level.
+
+| Enchantment level | Energy consume reduction |
+| ----------------- | ------------------------ |
+| 1                 | 10%                      |
+| 2                 | 20%                      |
+| 3                 | 30%                      |
+| 4                 | 40%                      |
+| 5                 | 50.1%                    |
+
+The result of the calculation is rounded. If an item would normally consume 1 Shadow Energy and is enchanted with Shadow Energy Storage level 5 it will no longer consume Shadow Energy at all. This does not apply to items which consume more than 1 Shadow Energy by default. Note that some [Curios items](#curios-items) still need to be charged to function even if they don't consume energy.
+
+The energy consume of [armor abilities](#armor-sets) is not affected by the Enchantment.
+
+An enchanted Book can be obtained in the [Altar of the Shadows](#special-recipes) by combining a book with a Dark Organic Metal Ingot and Ghost Powder.
+
+
+
 
 
 
@@ -454,6 +544,8 @@ There are multiple ways to use Structure Portals
 
 Crouch to go down, otherwise a usage will go upwards. The portals have a vertical distance of 80 blocks and a radius of 4 blocks. Therefore it is not necessary to place the Structure Portals directly above each other.
 
+When affected with [Paralyzing Aura](#paralyzing-aura) level 2, entities can no longer access Structure Portals.
+
 
 
 ---
@@ -480,7 +572,7 @@ For information on recipes the JEI (Just enough items) mod is recommended. Curre
 
 #### Recipe messages
 
-Some common errors and when trying to process recipes and other useful informations are displayed in the Gui.
+Some common errors when trying to process recipes and other useful information is displayed in the Gui.
 
 - "Required Level"
   - Indicates that at least one nearby Energy Source is a lower level than the level that is required for the recipe
@@ -521,16 +613,17 @@ Note that it might be necessary to re-fill the input slots of an Altar after add
   - this recipe will summon [Baelzor, Gatekeeper of the Shadowlands](#baelzor)
   - it will not directly output any item
   - see [Nether Progression](#the-nether)
-
 - Charging items with Shadow Energy
   - any chargable tool can be combined with as much Shadow Energy as it can store, see [Collecting Shadow Energy](#collecting-shadow-energy)
 - Combining Essence Bottles of same type
   - Essence bottles which contain exactly one [type of Shadow Energy](#shadow-energy-types) can be combined in the Altar
-
 - Removing enchantments
-  - An enchanted item can be combined with an Experience Shard and Icy Metal Ingots to remove its enchantment
+  - An enchanted item can be combined with an Experience Shard, Icy Metal Ingots and paper or redstone dust to remove its enchantment
   - For each Icy Metal Ingot one enchantment level of one enchantment is removed
-  - The enchantments are removed top to bottom in the order that they are listed on the item
+  - The order in which the enchantments are removed depends on the recipe
+    - using paper removes them top to bottom
+    - using redstone removes them bottom to top
+    - in the order in which they are displayed on the item
   - Enchantment levels can also be reduced by providing less Icy Metal than the Enchantment Level
   - It is possible to remove as many enchantments as there are present at once as long as no more than one stack of Icy Metal Ingots are required
   - Note that clearing enchantments also removes other data such as stored Shadow Energy from an item
@@ -555,11 +648,11 @@ Note that it might be necessary to re-fill the input slots of an Altar after add
   - The recipe can not use more than 15 Experience Shards for an enchantment at once
 - Enchanted books
   - various Enchanted Books can be created using Altar Recipes. These books will contain the Enchantment on level 1
-  - Reality Infusion
+  - [Reality Infusion](#reality-infusion)
     - Book + Pure Essence Bottle of Reality Energy + Fragment of Reality
-  - Shadow Energy Infusion
+  - [Shadow Energy Infusion](#shadow-energy-infusion)
     - Book + Reflective Essence + Shard of Unreality
-  - Shadow Energy Storage
+  - [Shadow Energy Storage](#shadow-energy-storage)
     - Book + Dark Organic Metal Ingot + Ghost Powder
 
 
@@ -571,6 +664,8 @@ Note that it might be necessary to re-fill the input slots of an Altar after add
 An Essence Bottle Extractor is used to move Shadow Energy from one Essence Bottle into several other bottles. It is most relevant for [obtaining Pure Essence Bottles](#shadow-energy-types). The top left slot receives an Essence Bottle that contains Shadow Energy. The top right slot is used to store additional bottles that will be used to split up the contents. 
 
 Example: if a bottle contains 3 different [Types of Shadow Energy](#shadow-energy-types) it should be combined with 3 empty bottles that can each store enough energy of that type. If a larger Essence Bottle contains more than 100 Shadow Energy of one Type and  it is split up to regular sized Essence Bottles multiple bottles will be used to extract the Energy. The Extractor can extract up to 9 bottles at once, if a large Essence Bottle contains more energy than that it can be processed in multiple steps by removing the extracted Bottles between each usage.
+
+It can also be used to extract Runes from the [Book of Runes](#book-of-runes).
 
 
 
@@ -643,7 +738,9 @@ The effects of being boosted by a Real Shadow are:
 
 The Eternal Shadow Reflection possesses all abilities of regular Shadow Reflections starting with much higher base stats. It will not mirror the equipment used by its attackers however it posses the powerful Blade of Eternity. Shadow Reflections summoned by the boss come with constant sets of equipment and will not mirror the Player.
 
-Eternal Shadow Reflections can manipulate the Eternal Flames to burn other entities. When an Entity stays within this Flame for too long the effect will continuously get stronger and deal more damage. The Eternal Flame can not be blocked by Fire Resistance or water buckets. Only Resistance to Unreal Magic Damage will reduce its damage.
+Eternal Shadow Reflections can manipulate the Eternal Flames to burn other entities. When an Entity stays within this Flame for too long the [effect](#eternal-flame) will continuously get stronger and deal more damage. The Eternal Flame can not be blocked by Fire Resistance or water buckets. Only Resistance to Unreal Magic Damage will reduce its damage.
+
+Additionally they posses the Eternal Chains which can used to Seal an entity away (applying 200 damage). In order to use the Eternal Chains the Eternal Shadow Reflection has to be able to constantly see its target. The Eternal Chains can also be interrupted by attacking the Eternal Shadow Reflection.
 
 Defeating an Eternal Reflection is challenging due to their Ability to manipulate time itself. Using the [Eternal Eye](#eternal-eye) they can define a point in the timeline that consists of location and health of the surrounding entities. When time is reset all entities will go back to their previous locations and have their health manipulated. The more an Eternal Reflection uses this ability the longer the intervals become. Due to the cooldown between creating points for a time reset the most important time to attack an Eternal Reflection is right after this ability was used. 
 
@@ -657,7 +754,7 @@ When an Eternal Reflection is defeated an Eternal Flame that will never disappea
 
 ...
 
-B.A.T ... what does that even mean? idk come up with something smart.
+B.A.T ... what does that even mean?
 
 
 
@@ -696,11 +793,15 @@ While any tool will deal damage to the Unreal, the usage of Shadow Damage or Unr
 
 #### Frostforged Thorvald
 
+[Freezing Annihilation](#freezing-annihilation)
+
 ...
 
 
 
 #### Ash of Baelzor
+
+[Unreal Depths Flame](#unreal-depths-flame)
 
 ...
 
@@ -728,13 +829,87 @@ note getNonUnrealDamageMultiplier...
 
 
 
+
+
+---
+
+## Potions
+
+
+
+### Mind confusion
+
+The Mind Confusion effect causes entities to partially loose control over their movements. It randomly increases or reduces the motion in each direction. Effects of a higher level will move entities around stronger and more often.
+
+
+
+### Knockback Resistance
+
+Knockback Resistance reduces the amount of knockback by 40% per level.
+
+
+
+### Shadow Virus
+
+The Shadow Virus applies damage to non-shadow entities over time. The damage per tick can increase from 1 up to 4 depending on the entities health making it very effective against entities with lots of health.
+
+The Fatal Shadow Virus is a variant of this Effect that spreads to nearby entities. It can spread in a range of 4 blocks. Effects of a higher level can spread to more entities at once. The effect is spread with  the same amplifier at 75% of its current duration.
+
+
+
+### Bane of Shadows
+
+Bane of Shadows protects entities from the Shadow Virus.
+
+
+
+### Paralyzing Aura
+
+The Paralyzing Aura effect prevents entities from breaking boss structures. It significantly reduces the amount of time it takes to break blocks such as Shadow Bricks or Unreal Bricks. Other blocks are not affected. Destroying all Sources of Paralyzing Aura nearby will stop this effect from being applied.
+
+At level 2 Structure Aura prevents entities from using [Structure portals](#structure-portal)
+
+
+
+### Eternal Flame
+
+The Eternal Flame is an Effect applied from flames summoned by an [Eternal Shadow Reflection](#eternal-shadow-reflection). The flames will not only deal damage faster but also 0.25 more damage per level.
+
+
+
+### Touch of Unreality
+
+The Touch of Unreality applies constant damage to entities each second. The damage increases by 0.5 per level.
+
+
+
+### Reality Bound
+
+The Reality Bound effect prevents entities from moving by constantly setting their movement to zero. It can be applied with the [Reality Infusion enchantment](#reality-infusion).
+
+
+
+### Unreal Depths Flame
+
+The Unreal Depths Flame is a slightly weaker variant of the [Eternal Flame](#eternal-flame) used by [Ash of Baelzor](#ash-of-baelzor).
+
+
+
+### Freezing Annihilation
+
+Freezing Annihilation applies constant damage at faster rates depending on the level of the effect. Additionally it slows down entities by 15% per level. It is used by [Frostforged Thorvald](#frostforged-thorvald)
+
+
+
+
+
 ---
 
 ## Structures
 
 
 
-list all structures, where they generate, names for commands
+list all structures, where they generate, names for locate commands
 
 ...
 
